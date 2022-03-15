@@ -40,7 +40,7 @@ Computing Bias:
   * Enhancing or intentionally excluding?
   * Intentionally harmful/hateful?
   * Receiving feedback from a wide variety of people?
-<img src="https://user-images.githubusercontent.com/9831592/158037451-d4c41288-f1c0-48f0-995b-c55e868a4e31.png" width="350" height="370">
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/computerbias.webp" width="480" height="370">
 
 ### College Board Topic 5.4 Crowdsourcing: ###
 
@@ -58,4 +58,34 @@ Essential Knowledge:
 * IOC-1.E.6 – Crowdsourcing offers new models for collaboration, such as connecting businesses or social causes with funding.
 
 Crowdsourcing:
-*
+* Increasing crowdsource allows for more reach beyond the community, 
+* Crowdsourcing enables the ability to attain shared information, share information, and participate in distributed computing.
+* Public Data Sets:
+  * Kaggle:
+    * Courses in visualizations, TensorFlow, AI, machine learning, and more.
+    * Competitions – Cash prizes, swag, props, etc.
+    * Notebooks – Code, data, notes, etc.
+  * Google Public Datasets:
+    * Free for the 1st terabyte.
+    * All-in-one package that uses BigQuery – Library and toolset for SQL.
+  * Data.gov:
+    * United States of America Government data.
+    * Agriculture, energy, water, health, and more.
+  * Your local government:
+    * Keeps them accountable.
+    * Help find solutions and trends in your area.
+* Distributed Computing:
+  * Donates spare computing power in order to help calculations.
+    * Examples: Protein folding, mathematics, climate, astrophysics, etc.
+* Crowdsourcing Innovations:
+  * Spotify:
+    * Collaborative Playlists.
+    * Algorithms.
+    * Metadata write-in.
+  * Crowdfunding:
+    * Kickstarter.
+    * IndieGoGo.
+    * Etc.
+  * Blockchain:
+    * Cryptocurrency.
+    * Other tokens - Concert tickets.

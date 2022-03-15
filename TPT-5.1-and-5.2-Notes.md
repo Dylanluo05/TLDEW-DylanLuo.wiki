@@ -1,5 +1,5 @@
 # TPT Notes: #
-### College Board Topic 5.1 Beneficial and Harmful Effects Notes: ##
+### College Board Topic 5.1 Beneficial and Harmful Effects Notes: ###
 
 #### Video #1: ####
 

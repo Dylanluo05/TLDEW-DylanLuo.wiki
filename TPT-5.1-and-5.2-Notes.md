@@ -47,7 +47,7 @@ Beneficial and Harmful Effects:
   * Sleep deprivation, depression, anxiety, and impulsivity.
   * Dopamine feedback loops.
 
-GitHub Pages Action:
+GitHub Pages Actions:
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
   * Beneficial:
     * Resources are easily accessible.
@@ -87,10 +87,7 @@ Digital Divide:
   * The Internet is used to protect and advocate the government.
   * There is a high level of surveillance on the Internet to protect the government.
 
-<img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/digitaldivide2.png" width="350" height="370">
-
-
-GitHub Pages Action – Digital Empowerment:
+GitHub Pages Actions – Digital Empowerment:
 1. How does someone empower themself in a digital world?
   * One empowers oneself in a digital world by choosing to use positive resources or programs in the digital world.
 2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte High School.
@@ -98,3 +95,4 @@ GitHub Pages Action – Digital Empowerment:
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
   * From my perspective, I do not really think there is anything in my community that is blocking digital empowerment. I believe that at Del Norte, there are not very many barriers that are blocking digital empowerment, as I have noticed that there are plenty of social media pages related to Del Norte High School clubs that promote digital empowerment as well as real-life empowerment. Elsewhere in poorer communities, there may be some barriers to digital empowerment, because digital technology is not as accessible.
 
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/digitaldivide2.png" width="350" height="370">

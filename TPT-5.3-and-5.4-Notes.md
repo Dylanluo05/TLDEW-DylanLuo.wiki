@@ -41,8 +41,8 @@ Computing Bias:
   * Intentionally harmful/hateful?
   * Receiving feedback from a wide variety of people?
 
-GitHub Pages Actions:
-
+GitHub Pages Actions. Break out into Study Groups of 2 or 3:
+* Summary and thoughts on the video – HP computers are racist: I believe that the Computing Bias is not intentional. I do not think HP as a company would dare to make an intentional Computing Bias like this, as discrimination against a certain racial group would spark outrage in the public. This is a harmful Computing Bias because the facial camera of the computer is unable to detect the faces and bodies of people that have a darker skin color, however, it most likely is not intentional. A possibility as to why this happens is that the HP computer cameras do not work very in identifying darker skin. In my opinion, this should be corrected, and HP can fix this by improving its HP computer cameras so that they can detect people of darker skin colors. 
 
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/computerbias.webp" width="480" height="370">
 
@@ -96,4 +96,8 @@ Crowdsourcing:
   * Blockchain:
     * Cryptocurrency.
     * Other tokens - Concert tickets.
+
+GitHub Pages Actions:
+*
+
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/crowdsourcing.jpeg" width="480" height="370">

@@ -58,8 +58,11 @@ Essential Knowledge:
 * IOC-1.E.6 – Crowdsourcing offers new models for collaboration, such as connecting businesses or social causes with funding.
 
 Crowdsourcing:
-* Increasing crowdsource allows for more reach beyond the community, 
+* Increasing crowdsourcing allows for more reach beyond the community, and as a result will reduce Computer Bias.
 * Crowdsourcing enables the ability to attain shared information, share information, and participate in distributed computing.
+* Obtaining Data Via Crowdsourcing:
+  * Crowdsourcing collects external data through APIs. A prominent API is RapidAPI. The data we attain through Crowdsourcing influence the way we code and show possibilities in attaining and analyzing data.
+  * GitHub is another great example of code Crowdsourcing. Many of us coders have forked from repositories and exchanged code with peer programmers. Crowdsourcing on GitHub allows us to analyze GitHub code, as well as attain profiles and information of a person's coding history
 * Public Data Sets:
   * Kaggle:
     * Courses in visualizations, TensorFlow, AI, machine learning, and more.
@@ -89,3 +92,4 @@ Crowdsourcing:
   * Blockchain:
     * Cryptocurrency.
     * Other tokens - Concert tickets.
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/crowdsourcing.jpeg" width="480" height="370">

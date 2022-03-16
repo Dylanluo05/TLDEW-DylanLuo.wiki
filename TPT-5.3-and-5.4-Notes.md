@@ -42,7 +42,10 @@ Computing Bias:
   * Receiving feedback from a wide variety of people?
 
 GitHub Pages Actions. Break out into Study Groups of 2 or 3:
-* Summary and thoughts on the video – HP computers are racist: I believe that the Computing Bias is not intentional. I do not think HP as a company would dare to make an intentional Computing Bias like this, as discrimination against a certain racial group would spark outrage in the public. This is a harmful Computing Bias because the facial camera of the computer is unable to detect the faces and bodies of people that have a darker skin color, however, it most likely is not intentional. A possibility as to why this happens is that the HP computer cameras do not work very in identifying darker skin. In my opinion, this should be corrected, and HP can fix this by improving its HP computer cameras so that they can detect people of darker skin colors. 
+1. Watch the video: HP computers are racist.
+   * Done.
+2. Come up with some thoughts on the video and be ready to discuss them as I call on you. 
+   * Summary and thoughts on the video – HP computers are racist: I believe that the Computing Bias is not intentional. I do not think HP as a company would dare to make an intentional Computing Bias like this, as discrimination against a certain racial group would spark outrage in the public. This is a harmful Computing Bias because the facial camera of the computer is unable to detect the faces and bodies of people that have a darker skin color, however, it most likely is not intentional. A possibility as to why this happens is that the HP computer cameras do not work very in identifying darker skin. In my opinion, this should be corrected, and one way HP can fix this is by improving its HP computer cameras so that they can detect people of darker skin colors. 
 
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/computerbias.webp" width="480" height="370">
 
@@ -98,6 +101,9 @@ Crowdsourcing:
     * Other tokens - Concert tickets.
 
 GitHub Pages Actions:
-*
+1. CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
+   * An idea that I have that involves Crowdsourcing is an application that enables Computer Science Principles students the ability to access a website where they can participate in collaborative programming. A plan that I have is that the application will essentially be like Google Drive, where users can edit a program of code at the same time and be able to view the live changes.
+2. What about Del Norte Crowdsourcing? Could your final project be better with Crowdsourcing?
+   * The Computer Science Principles class at Del Norte should have access to more collaborative coding websites. A communications website that is very useful is Discord, which allows for convenient text communication, voice communication, as well as video and screen share communication. GitHub is also a great example of Crowdsourcing, and our Del Norte Computer Science Principles class is already using it as a viable application. My final Computer Science Principles project would benefit a lot from Crowdsourcing, as Crowdsourcing offers the opportunities of distributed computing, the attainment of data and code information, programming collaboration, and many more great advantages.
 
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/raw/master/static/assets/crowdsourcing.jpeg" width="480" height="370">

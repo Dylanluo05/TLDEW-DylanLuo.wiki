@@ -1,4 +1,4 @@
-# TPT Notes: #
+# TPT Notes #
 ### College Board Topic 5.3 Computing Bias: ###
 
 #### Video #1: ####

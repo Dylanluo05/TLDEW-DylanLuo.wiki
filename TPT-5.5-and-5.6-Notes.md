@@ -146,7 +146,7 @@ Safe Computing:
     * A public key for encrypting.
     * A private key for decrypting.
     * The sender does not need the receiver's private key to encrypt a message.
-    * The receiver's private key <b>is</b> required to descrypt the message.
+    * The receiver's private key <b>IS</b> required to descrypt the message.
 * Digital Certificates:
   * Certificate authorities issue digital certificates that validate the ownership of the encryption keys used in secure communications and are based on a trust model.
 

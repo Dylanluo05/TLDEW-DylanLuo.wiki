@@ -102,13 +102,53 @@ Safe Computing:
 #### Video #2: ####
 
 Learning Objective:
-* IOC-1.F – 
+* IOC-2.B – Explain how computing resources can be protected and can be misused. 
 
 Essential Knowledge:
-* IOC-1.F.1 – 
+* IOC-2.B.1 – Authentication measures protect devices and information from unauthorized access. Examples of authentication measures include strong passwords and multifactor authentication.
+* IOC-2.B.2 – A strong password is something that is easy for a user to remember, but would be difficult for someone else to guess based on the knowledge about that user.
+* IOC-2.B.3 – Multifactor authentication is a method of computer access control in which a user is only granted access after successfully presenting several separate pieces of evidence to an authentication mechanism, typically in at least two of the following categories: knowledge (something they know), possession (something they have), and inherence (something they are).
+* IOC-2.B.4 – Multifactor authentication requires at least two steps to unlock protected information; each step adds a new layer of security that must be broken to gain unauthorized access.
+* IOC-2.B.5 – Encryption is the process of encoding data in order to prevent unauthorized access. Decryption is the process of decoding the data. Two common encryption approaches are:
+  * Symmetric Key Encryption involves one key for both encryption and decryption.
+  * Public Key Encryption pairs a public key for encryption and a private key for decryption. The sender does not need the receiver's private key to encrypt a message, but the receiver's private key is required to decrypt the message.
+* IOC-2.B.6 – Certificate authorities issue digital certificates that validate the ownership of encryption keys used in secure communications and are based on a trust model.
+* IOC-2.B.7 – Computer virus monitoring programs and malware scanning software can help protect a computing system against infection.
+* IOC-2.B.8 – A computer virus is a malicious program that can copy itself and gain access to a computer in an unauthorized way. Computer viruses often attach themselves to legitimate programs and start to run independently on a computer.
+* IOC-2.B.9 – Malware is software intended to damage a computing system or to take partial control over its operation.
+* IOC-2.B.10 – All real world systems have errors or design flaws that can be exploited to compromise them. Regular software updates can help fix errors that could compromise a computing system.
+* IOC-2.B.11 – Users can control the permissions of the programs they have for gathering user information. Users should definitely review the permissions settings on the programs they install so that they can protect their own privacy.
 
 Safe Computing:
-* 
+* Authentication:
+  * Authentication measures protect devices and information from unauthorized access.
+  * Authentication measures:
+    * Strong Passwords.
+    * Multi-factor Authentication.
+  * Creating Strong Passwords:
+    * 10 or more characters, must contain a symbol, must contain a number, and must contain both lowercase and uppercase letters.
+* Virus and Malware:
+  * Viruses are malicious programs that can copy themselves and gain access to systems that they are not supposed to be allowed in.
+  * Malware are usually intended to damage a computing system or to take partial control over its operation.
+    * Can infiltrate a system by posing as legitimate programs or by attaching itself to legitimate programs, like email attachments.
+  * Virus scans can help in preventing malicious code from getting into and affecting your system.
+* Encryption and Decryption:
+  * Once legitimate access to a system is gained, it is important to ensure data sent to and from the system remains uncompromised.
+  * Encryption: The process of encoding data to prevent unauthorized access. 
+    * Example: Secret Message --> Stejtt Bgkhavg.
+  * Decryption: The process of decoding data.
+    * Example: Stejtt Bgkhavg --> Secret Message.
+  * Two types of encryption:
+    * Symmetric encryption and Asymmetric encryption.
+  * Symmetric Encryption: One key is used to both encrypt and decrypt data.
+    * Example: Caesar Cipher.
+  * Asymmetric Encryption: Also known as Public Key Encryption. It uses two keys.
+    * A public key for encrypting.
+    * A private key for decrypting.
+    * The sender does not need the receiver's private key to encrypt a message.
+    * The receiver's private key <b>is</b> required to descrypt the message.
+* Digital Certificates:
+  * Certificate authorities issue digital certificates that validate the ownership of the encryption keys used in secure communications and are based on a trust model.
 
 #### Video #3: ####
 

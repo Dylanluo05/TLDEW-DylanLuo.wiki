@@ -94,7 +94,7 @@ Safe Computing:
   * Google knows where you are headed if you use Google Maps.
   * Your phone's WiFi signal might be tracked while shopping.
   * Stores with cameras may take your picture and store it.
-  * The information of you created by all of this activity is very detailed and you have very little control over who sees it.
+  * The information of you created by all of this activity is very detailed, and you have very little control over who sees the information.
   * The information placed online is difficult to delete!
   * Information posted to social media can be used by others and combined with other sources to conclude private information about you.
     * This information can then be used in ways that were not intended and may have either a harmful or beneficial impact.
@@ -155,13 +155,28 @@ Safe Computing:
 #### Video #3: ####
 
 Learning Objective:
-* IOC-1.F – 
+* IOC-2.C – Explain how unauthorized access to computing resources is gained.
 
 Essential Knowledge:
-* IOC-1.F.1 – 
+* IOC-2.C.1 – Phishing is a technique that attempts to trick a user into providing personal information. The personal information can then be used to access sensitive online resources, such as bank accounts and emails.
+* IOC-2.C.2 – Keylogging is the use of a program to record every keystroke made by a computer user in order to gain fraudulent access to passwords and other confidential information.
+* IOC-2.C.3 – Data sent over public networks can be intercepted, analyzed, and modified. One way that this can happen is through a rogue access point.
+* IOC-2.C.4 – A rogue access point is a wireless access point that gives unauthorized access to secure networks.
+* IOC-2.C.5 – A malicious link can be disguised on a web page or in an email message.
+* IOC-2.C.6 – Unsolicited emails, attachments, links, and forms in emails can be used to compromise the security of a computing system. These can come from unknown senders or from known senders whose security has been compromised.
+* IOC-2.C.7 – Untrustworthy (Often free) downloads from freeware or shareware sites can contain malware.
 
 Safe Computing:
-* 
+* The Importance of the Internet is that the Internet is an integral part of our lives.
+* Risks to Personal Safety:
+  * Phishing: An attempt to trick a user into providing personal information, like usernames and passwords, account numbers, or social security numbers.
+  * Phishing emails often look like they are from a company you know and trust:
+    * Examples: Your social networking site, your bank, your credit card company, your video streaming service, your online store, ETC.
+  * Phishing emails trick you into clicking a link or opening an attachment.
+  * Clicking a link or opening an attachment in a phishing email will likely cause unexpected harm:
+    * Examples: Virus installed on your computer, spoofed banking website, keylogger installed, ETC.
+  * Keylogger: Records every keystroke made by a user in order to gain fraudulent access to passwords or other confidential information.
+  * Rogue Access Point: A wireless network that can give unauthorized access to secure networks.
 
 GitHub Pages Actions:
 1. 

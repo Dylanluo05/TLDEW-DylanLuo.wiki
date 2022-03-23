@@ -138,6 +138,8 @@ Safe Computing:
     * Example: Secret Message --> Stejtt Bgkhavg.
   * Decryption: The process of decoding data.
     * Example: Stejtt Bgkhavg --> Secret Message.
+  * Biometrics is something that is used in secure systems, fingerprints, or facial recognition.
+  * Secure Sockets Layer (SSL) uses both Asymmetric and Symmetric Encryption.
   * Two types of encryption:
     * Symmetric encryption and Asymmetric encryption.
   * Symmetric Encryption: One key is used to both encrypt and decrypt data.

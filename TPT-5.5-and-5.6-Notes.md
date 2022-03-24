@@ -43,7 +43,11 @@ Legal and Ethical Concerns:
 
 GitHub Pages Actions:
 1. When you create a GitHub repository it requests a license type. Review the license types in relationship to this Tech Talk and make some notes in your GitHub pages.
-2. Make a license for your personal and Team project. Document license you picked and why.
+   * GitHub offers many licenses when you create a GitHub repository. Some examples include: Academic Free License, Apache License, Creative Commons License Family, MIT License, ETC. All of these licenses have to do with computing and all fall under the topic of Legal and Ethical Concerns.
+2. Make a license for your personal and Team project. Document the license you picked and why.
+   * I chose to use the MIT license for my personal project, and my team decided to also use the MIT license for our Team project. I chose the MIT license because I am interested in MIT university. I know that MIT is a prestigious university that focuses primarily on modern science and technology, and so their computing license should be updated, modern, and effective.
+   * [Personal GitHub MIT License](https://github.com/Dylanluo05/TLDEW-DylanLuo/blob/main/LICENSE)
+   * [Team GitHub MIT License](https://github.com/Ethan-Gravin25/TLDEW/blob/main/LICENSE)
 
 ### College Board Topic 5.6 Safe Computing: ###
 
@@ -179,4 +183,10 @@ Safe Computing:
   * Rogue Access Point: A wireless network that can give unauthorized access to secure networks.
 
 GitHub Pages Actions:
-1. 
+1. Describe PII you have seen on a project in CompSci Principles.
+   * In Trimester 2, my team worked on the CRUD Project. In the project, we used CRUD and databases to store Personally Identifiable Information (PII) such as usernames, emails, passwords, ETC.
+2. What are your feelings about PII and your exposure?
+3. Describe good and bad passwords? What is another step that is used to assist in authentication?
+4. Try to describe Symmetric and Asymmetric encryption.
+5. Provide and example of encryption we used in deployment.
+6. Describe a phishing scheme you have learned about the hard way. Describe some other phishing techniques.

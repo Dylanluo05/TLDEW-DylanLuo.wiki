@@ -83,7 +83,7 @@ Safe Computing:
 * Search engines maintain a history of what you search.
 * Your search history is used to suggest other websites you may like or for targeted marketing.
   * Your location can even be collected.
-* Personally Identifiable Information (PI): The Good and The Bad.
+* Personally Identifiable Information (PII): The Good and The Bad.
   * Pros:
     * PII can be used to enhance users' online experiences.
   * Cons:
@@ -186,8 +186,15 @@ GitHub Pages Actions:
 1. Describe PII you have seen on a project in CompSci Principles.
    * In Trimester 2, my team worked on the CRUD Project. In the project, we used CRUD and databases to store Personally Identifiable Information (PII) such as names, ages, usernames, emails, phone numbers, passwords, ETC.
 2. What are your feelings about PII and your exposure?
-   * I feel like Personally Identifiable Information (PII) has both harmful and beneficial effects, as there are some types of information that should remain private, but there are also some types of information that can enhance users' online experiences.
+   * I feel like Personally Identifiable Information (PII) has both harmful and beneficial effects, as there are some types of information that should remain private, but there are also some types of information that can enhance users' online experiences. For example, my PII allow the Internet to know what types of advertisements and what types of products appeal to me.
 3. Describe good and bad passwords? What is another step that is used to assist in authentication?
+   * Good passwords contain 10 or more characters, a symbol, a number, and both lowercase and uppercase letters. Bad passwords lack these aspects and are usually not complex.
+     * Bad Password Example: Dylanistall.
+     * Good Password Example: Dyl@n1sTAll.
+   * Another step to aid in authentication is Multifactor Authentication. Multifactor Authentication is a type of computer access control where a user is only granted access after successfully presenting several separate pieces of evidence to an authentication mechanism, usually in at least two of the following categories: knowledge (something they know), possession (something they have), and inherence (something they are).
 4. Try to describe Symmetric and Asymmetric encryption.
+   * Symmetric Encryption involves one key for both encryption and decryption, while Asymmetric Encryption, also known as Public Key Encryption, pairs a public key for encryption and a private key for decryption. For this type of encryption, the sender does not need the receiver's private key to encrypt a message, but the receiver's private key is required to decrypt the message.
 5. Provide an example of encryption we used in deployment.
-6. Describe a phishing scheme you have learned about the hard way. Describe some other phishing techniques.
+   * During deployment, we used SSL encryption.
+6. Describe a phishing scheme you have learned about the hard way. Describe some other phishing techniques. 
+   * I have personally not fallen for a phishing scheme. An example of a phishing technique: A user receives an email from a seemingly trustworthy online shopping website. The email asks the user to click on the link within it, which will allow them to receive a giveaway of luxurious goods. The link, however, is malicious, and upon clicking on the link, a secret keylogger is installed on the user's computer. This malicious keylogger then collects the user's Personally Identifiable Information (PII).

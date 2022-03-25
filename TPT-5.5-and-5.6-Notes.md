@@ -186,6 +186,7 @@ GitHub Pages Actions:
 1. Describe PII you have seen on a project in CompSci Principles.
    * In Trimester 2, my team worked on the CRUD Project. In the project, we used CRUD and databases to store Personally Identifiable Information (PII) such as names, ages, usernames, emails, phone numbers, passwords, ETC.
 2. What are your feelings about PII and your exposure?
+   * I feel like Personally Identifiable Information (PII) has both harmful and beneficial effects, as there are some types of information that should remain private, but there are also some types of information that can enhance users' online experiences.
 3. Describe good and bad passwords? What is another step that is used to assist in authentication?
 4. Try to describe Symmetric and Asymmetric encryption.
 5. Provide an example of encryption we used in deployment.
